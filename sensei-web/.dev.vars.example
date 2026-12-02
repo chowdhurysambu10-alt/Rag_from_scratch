@@ -1,0 +1,10 @@
+# Copy this file to .dev.vars inside sensei-web, then supply your service settings.
+# .dev.vars is ignored by Git. Never put service-role or provider keys in browser code.
+SUPABASE_URL="https://YOUR_PROJECT.supabase.co"
+SUPABASE_ANON_KEY="YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY"
+SUPABASE_SERVICE_ROLE_KEY="YOUR_SUPABASE_SERVICE_ROLE_KEY"
+QDRANT_URL="https://YOUR_CLUSTER.cloud.qdrant.io"
+QDRANT_API_KEY="YOUR_QDRANT_API_KEY"
+QDRANT_COLLECTION="YOUR_EXISTING_COLLECTION"
+GROQ_API_KEY="YOUR_GROQ_API_KEY"
+GROQ_MODEL="openai/gpt-oss-20b"

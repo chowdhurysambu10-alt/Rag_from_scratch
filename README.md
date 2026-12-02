@@ -1,3 +1,5 @@
+> **Looking for the published Sensei app?** The complete current UI and backend are in [`sensei-web/`](sensei-web/). Start with the [local setup guide](sensei-web/README-GITHUB.md) and [change summary](SENSEI_CHANGES.md). The original Python project is documented below.
+
 # 🧠 RAG from Scratch — AI Knowledge & Chat Platform
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
